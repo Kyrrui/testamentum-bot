@@ -1,26 +1,26 @@
 {
-  "book": "Romans",
-  "chapter": "14",
-  "verse_start": "1",
-  "verse_end": "4",
+  "book": "1 Corinthians",
+  "chapter": "12",
+  "verse_start": "12",
+  "verse_end": "15",
   "verses": [
     {
-      "verse": "1",
-      "text": "Him that is weak in the faith receive ye, but not to doubtful disputations."
+      "verse": "12",
+      "text": "For as the body is one, and hath many members, and all the members of that one body, being many, are one body: so also is Christ."
     },
     {
-      "verse": "2",
-      "text": "For one believeth that he may eat all things: another, who is weak, eateth herbs."
+      "verse": "13",
+      "text": "For by one Spirit are we all baptized into one body, whether we be Jews or Gentiles, whether we be bond or free; and have been all made to drink into one Spirit."
     },
     {
-      "verse": "3",
-      "text": "Let not him that eateth despise him that eateth not; and let not him which eateth not judge him that eateth: for God hath received him."
+      "verse": "14",
+      "text": "For the body is not one member, but many."
     },
     {
-      "verse": "4",
-      "text": "Who art thou that judgest another man’s servant? to his own master he standeth or falleth. Yea, he shall be holden up: for God is able to make him stand."
+      "verse": "15",
+      "text": "If the foot shall say, Because I am not the hand, I am not of the body; is it therefore not of the body?"
     }
   ],
-  "section": "Concerning Them That Eat Not and Them That Eat",
-  "date": "2026-11-28"
+  "section": "Concerning the Mutual Help of the Members",
+  "date": "2026-11-29"
 }

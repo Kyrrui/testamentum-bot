@@ -1,26 +1,26 @@
 {
-  "book": "1 Corinthians",
-  "chapter": "12",
-  "verse_start": "12",
-  "verse_end": "15",
+  "book": "2 Corinthians",
+  "chapter": "10",
+  "verse_start": "3",
+  "verse_end": "6",
   "verses": [
     {
-      "verse": "12",
-      "text": "For as the body is one, and hath many members, and all the members of that one body, being many, are one body: so also is Christ."
+      "verse": "3",
+      "text": "For though we walk in the flesh, we do not war after the flesh:"
     },
     {
-      "verse": "13",
-      "text": "For by one Spirit are we all baptized into one body, whether we be Jews or Gentiles, whether we be bond or free; and have been all made to drink into one Spirit."
+      "verse": "4",
+      "text": "For the weapons of our warfare are not carnal, but mighty through God to the pulling down of strong holds;"
     },
     {
-      "verse": "14",
-      "text": "For the body is not one member, but many."
+      "verse": "5",
+      "text": "Casting down imaginations, and every high thing that exalteth itself against the knowledge of God, and bringing into captivity every thought to the obedience of Christ;"
     },
     {
-      "verse": "15",
-      "text": "If the foot shall say, Because I am not the hand, I am not of the body; is it therefore not of the body?"
+      "verse": "6",
+      "text": "And having in a readiness to revenge all disobedience, when your obedience is fulfilled."
     }
   ],
-  "section": "Concerning the Mutual Help of the Members",
-  "date": "2026-11-29"
+  "section": "Concerning the Weapons of the Saints, Which Are Not Carnal, but the Power of God",
+  "date": "2026-11-30"
 }

@@ -1,26 +1,30 @@
 {
-  "book": "Laodiceans",
-  "chapter": "4",
-  "verse_start": "3",
-  "verse_end": "6",
+  "book": "Evangelicon",
+  "chapter": "7",
+  "verse_start": "72",
+  "verse_end": "76",
   "verses": [
     {
-      "verse": "3",
-      "text": "Endeavouring to keep the unity of the Spirit in the bond of peace."
+      "verse": "72",
+      "text": "Then Jesus went thence, and departed into the coasts of Tyre and Sidon."
     },
     {
-      "verse": "4",
-      "text": "There is one body, and one Spirit, even as ye are called in one hope of your calling;"
+      "verse": "73",
+      "text": "And, behold, a woman of Canaan came out of the same coasts, and cried unto him, saying, Have mercy on me, O Lord, thou son of David; my daughter is grievously vexed with a devil."
     },
     {
-      "verse": "5",
-      "text": "One Lord, one faith, one baptism,"
+      "verse": "74",
+      "text": "But he answered her not a word. And his disciples came and besought him, saying, Send her away; for she crieth after us."
     },
     {
-      "verse": "6",
-      "text": "One God and Father of all, who is above all, and through all, and in you all."
+      "verse": "75",
+      "text": "But he answered and said, I am not sent but unto the lost sheep of the house of Israel."
+    },
+    {
+      "verse": "76",
+      "text": "Then came she and worshipped him, saying, Lord, help me."
     }
   ],
-  "section": "Concerning the Unity of the Spirit of Peace, to Be Preserved in the Bond",
-  "date": "2026-12-02"
+  "section": "Concerning the Woman of Canaan",
+  "date": "2026-12-03"
 }

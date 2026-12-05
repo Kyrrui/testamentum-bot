@@ -1,30 +1,26 @@
 {
-  "book": "Psalmicon",
-  "chapter": "23",
-  "verse_start": "10",
-  "verse_end": "14",
+  "book": "Romans",
+  "chapter": "5",
+  "verse_start": "17",
+  "verse_end": "20",
   "verses": [
     {
-      "verse": "10",
-      "text": "But a wheel received the letter, and the letter rested upon it;"
+      "verse": "17",
+      "text": "For if by one man’s offence death reigned by one; much more they which receive abundance of grace and of the gift of righteousness shall reign in life by one, Jesus Christ."
     },
     {
-      "verse": "11",
-      "text": "And there was with it a sign of the kingdom and of the government:"
+      "verse": "18",
+      "text": "Therefore as by the offence of one judgment came upon all men to condemnation; even so by the righteousness of one the free gift came upon all men unto justification of life."
     },
     {
-      "verse": "12",
-      "text": "And every thing which tried to move the wheel, it mowed down and cut in pieces:"
+      "verse": "19",
+      "text": "For as by one man’s disobedience many were made sinners, so by the obedience of one shall many be made righteous."
     },
     {
-      "verse": "13",
-      "text": "And it gathered the multitude of adversaries, and bridged the rivers and crossed over and rooted up many forests and made a broad path."
-    },
-    {
-      "verse": "14",
-      "text": "The head went down unto the feet; for unto the feet ran the wheel and the sign that was upon it."
+      "verse": "20",
+      "text": "Moreover the law entered, that the offence might abound. But where sin abounded, grace did much more abound:"
     }
   ],
-  "section": "",
-  "date": "2026-12-04"
+  "section": "Concerning Righteousness, Which He Showeth to Reign unto Life as Sin Reigned unto Death",
+  "date": "2026-12-05"
 }

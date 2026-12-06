@@ -1,26 +1,30 @@
 {
-  "book": "Romans",
-  "chapter": "5",
-  "verse_start": "17",
-  "verse_end": "20",
+  "book": "1 Corinthians",
+  "chapter": "15",
+  "verse_start": "45",
+  "verse_end": "49",
   "verses": [
     {
-      "verse": "17",
-      "text": "For if by one man’s offence death reigned by one; much more they which receive abundance of grace and of the gift of righteousness shall reign in life by one, Jesus Christ."
+      "verse": "45",
+      "text": "And so it is written, The first man was made a living soul; the last Lord was made a quickening spirit."
     },
     {
-      "verse": "18",
-      "text": "Therefore as by the offence of one judgment came upon all men to condemnation; even so by the righteousness of one the free gift came upon all men unto justification of life."
+      "verse": "46",
+      "text": "Howbeit that was not first which is spiritual, but that which is natural; and afterward that which is spiritual."
     },
     {
-      "verse": "19",
-      "text": "For as by one man’s disobedience many were made sinners, so by the obedience of one shall many be made righteous."
+      "verse": "47",
+      "text": "The first man is of the earth, earthy: the second man is the Lord from heaven."
     },
     {
-      "verse": "20",
-      "text": "Moreover the law entered, that the offence might abound. But where sin abounded, grace did much more abound:"
+      "verse": "48",
+      "text": "As is the earthy, such are they also that are earthy: and as is the heavenly, such are they also that are heavenly."
+    },
+    {
+      "verse": "49",
+      "text": "And as we have borne the image of the earthy, we shall also bear the image of the heavenly."
     }
   ],
-  "section": "Concerning Righteousness, Which He Showeth to Reign unto Life as Sin Reigned unto Death",
-  "date": "2026-12-05"
+  "section": "Concerning the Earthly Man and the Heavenly",
+  "date": "2026-12-06"
 }

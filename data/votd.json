@@ -1,30 +1,30 @@
 {
-  "book": "1 Corinthians",
-  "chapter": "15",
-  "verse_start": "45",
-  "verse_end": "49",
+  "book": "Evangelicon",
+  "chapter": "3",
+  "verse_start": "21",
+  "verse_end": "25",
   "verses": [
     {
-      "verse": "45",
-      "text": "And so it is written, The first man was made a living soul; the last Lord was made a quickening spirit."
+      "verse": "21",
+      "text": "And it came to pass, that, as the people pressed upon him to hear the word of God, he stood by the lake of Gennesaret,"
     },
     {
-      "verse": "46",
-      "text": "Howbeit that was not first which is spiritual, but that which is natural; and afterward that which is spiritual."
+      "verse": "22",
+      "text": "And saw two ships standing by the lake: but the fishermen were gone out of them, and were washing their nets."
     },
     {
-      "verse": "47",
-      "text": "The first man is of the earth, earthy: the second man is the Lord from heaven."
+      "verse": "23",
+      "text": "And he entered into one of the ships, which was Simon’s, and prayed him that he would thrust out a little from the land. And he sat down, and taught the people out of the ship."
     },
     {
-      "verse": "48",
-      "text": "As is the earthy, such are they also that are earthy: and as is the heavenly, such are they also that are heavenly."
+      "verse": "24",
+      "text": "Now when he had left speaking, he said unto Simon, Launch out into the deep, and let down your nets for a draught."
     },
     {
-      "verse": "49",
-      "text": "And as we have borne the image of the earthy, we shall also bear the image of the heavenly."
+      "verse": "25",
+      "text": "And Simon answering said unto him, Teacher, we have toiled all the night, and have taken nothing: nevertheless at thy word I will let down the net."
     }
   ],
-  "section": "Concerning the Earthly Man and the Heavenly",
-  "date": "2026-12-06"
+  "section": "Concerning the Draught of Fishes",
+  "date": "2026-12-07"
 }

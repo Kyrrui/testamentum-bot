@@ -1,26 +1,26 @@
 {
-  "book": "1 Timothy",
-  "chapter": "6",
-  "verse_start": "16",
-  "verse_end": "19",
+  "book": "2 Corinthians",
+  "chapter": "13",
+  "verse_start": "8",
+  "verse_end": "11",
   "verses": [
     {
-      "verse": "16",
-      "text": "Charge them that are rich in this world, that they be not highminded, nor trust in uncertain riches, but in the living God, who giveth us richly all things to enjoy;"
+      "verse": "8",
+      "text": "For we can do nothing against the truth, but for the truth."
     },
     {
-      "verse": "17",
-      "text": "Laying up in store for themselves a good foundation against the time to come, that they may lay hold on eternal life."
+      "verse": "9",
+      "text": "For we are glad, when we are weak, and ye are strong: and this also we wish, even your perfection."
     },
     {
-      "verse": "18",
-      "text": "O Timothy, keep that which is committed to thy trust, avoiding profane and vain babblings, and oppositions of science falsely so called:"
+      "verse": "10",
+      "text": "Therefore I write these things being absent, lest being present I should use sharpness, according to the power which the Lord hath given me to edification, and not to destruction."
     },
     {
-      "verse": "19",
-      "text": "Which some professing have erred concerning the faith. Grace be with thee. Amen."
+      "verse": "11",
+      "text": "Finally, brethren, farewell. Be perfect, be of good comfort, be of one mind, live in peace; and the God of love and peace shall be with you."
     }
   ],
-  "section": "Concerning the Uncertainty of Riches, and Hope in the Living God",
-  "date": "2026-12-08"
+  "section": "Concerning the Saints, Which Preach Nothing against the Truth, but All Things for the Truth",
+  "date": "2026-12-10"
 }

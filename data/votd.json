@@ -1,26 +1,26 @@
 {
-  "book": "2 Corinthians",
-  "chapter": "13",
-  "verse_start": "8",
-  "verse_end": "11",
+  "book": "Psalmicon",
+  "chapter": "36",
+  "verse_start": "1",
+  "verse_end": "4",
   "verses": [
     {
-      "verse": "8",
-      "text": "For we can do nothing against the truth, but for the truth."
+      "verse": "1",
+      "text": "The Spirit of the Lord rested upon me, and the Spirit raised me on high,"
     },
     {
-      "verse": "9",
-      "text": "For we are glad, when we are weak, and ye are strong: and this also we wish, even your perfection."
+      "verse": "2",
+      "text": "And made me stand upon my feet in the height of the Lord, before His fulness and His glory, while I praised Him by the composition of His psalms."
     },
     {
-      "verse": "10",
-      "text": "Therefore I write these things being absent, lest being present I should use sharpness, according to the power which the Lord hath given me to edification, and not to destruction."
+      "verse": "3",
+      "text": "The Spirit brought me forth before the face of the Lord; and while yet a son of man, I was named an enlightened son of God."
     },
     {
-      "verse": "11",
-      "text": "Finally, brethren, farewell. Be perfect, be of good comfort, be of one mind, live in peace; and the God of love and peace shall be with you."
+      "verse": "4",
+      "text": "And I was glorious among them that glorify, and great among the mighty."
     }
   ],
-  "section": "Concerning the Saints, Which Preach Nothing against the Truth, but All Things for the Truth",
-  "date": "2026-12-10"
+  "section": "",
+  "date": "2026-12-11"
 }

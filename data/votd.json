@@ -1,26 +1,30 @@
 {
-  "book": "Psalmicon",
-  "chapter": "36",
-  "verse_start": "1",
-  "verse_end": "4",
+  "book": "Evangelicon",
+  "chapter": "20",
+  "verse_start": "43",
+  "verse_end": "47",
   "verses": [
     {
-      "verse": "1",
-      "text": "The Spirit of the Lord rested upon me, and the Spirit raised me on high,"
+      "verse": "43",
+      "text": "And there was also a contention among them, which of them is accounted to be greater."
     },
     {
-      "verse": "2",
-      "text": "And made me stand upon my feet in the height of the Lord, before His fulness and His glory, while I praised Him by the composition of His psalms."
+      "verse": "44",
+      "text": "And he said unto them, The kings of the nations have lordship over them; and they that have authority over them are called benefactors."
     },
     {
-      "verse": "3",
-      "text": "The Spirit brought me forth before the face of the Lord; and while yet a son of man, I was named an enlightened son of God."
+      "verse": "45",
+      "text": "But ye shall not be so: but he that is the greater among you, let him be as the younger; and he that leadeth as he that serveth."
     },
     {
-      "verse": "4",
-      "text": "And I was glorious among them that glorify, and great among the mighty."
+      "verse": "46",
+      "text": "For whether is greater- he that reclineth at meat, or he that serveth? is not he that reclineth? But I am in the midst of you as he that serveth."
+    },
+    {
+      "verse": "47",
+      "text": "Ye are they which have continued with me in my temptations."
     }
   ],
-  "section": "",
-  "date": "2026-12-11"
+  "section": "Concerning Them Which Disputed Who Should Be Greatest",
+  "date": "2026-12-12"
 }

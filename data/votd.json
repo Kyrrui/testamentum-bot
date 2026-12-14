@@ -1,30 +1,26 @@
 {
-  "book": "2 Timothy",
-  "chapter": "2",
-  "verse_start": "14",
-  "verse_end": "18",
+  "book": "Metrodorus",
+  "chapter": "5",
+  "verse_start": "1",
+  "verse_end": "4",
   "verses": [
     {
-      "verse": "14",
-      "text": "But in a great house there are not only vessels of gold and of silver, but also of wood and of earth; and some to honour, and some to dishonour."
+      "verse": "1",
+      "text": "Flee evil arts, or rather hold thou discourse about these."
     },
     {
-      "verse": "15",
-      "text": "If a man therefore purge himself from these, he shall be a vessel unto honour, sanctified, and meet for the master’s use, and prepared unto every good work."
+      "verse": "2",
+      "text": "Tell my sisters to love the Lord and to be content with their husbands in flesh and in spirit."
     },
     {
-      "verse": "16",
-      "text": "Flee also youthful lusts: but follow righteousness, faith, charity, peace, with them that call on the Lord out of a pure heart."
+      "verse": "3",
+      "text": "In like manner also charge my brothers in the name of Jesus Christ to love their wives, as the Lord loved the Church."
     },
     {
-      "verse": "17",
-      "text": "But foolish and unlearned questions avoid, knowing that they do gender strifes."
-    },
-    {
-      "verse": "18",
-      "text": "And the servant of the Lord must not strive; but be gentle unto all men, apt to teach, patient,"
+      "verse": "4",
+      "text": "If any one is able to abide in chastity to the honour of the flesh of the lord, let him so abide without boasting."
     }
   ],
-  "section": "Concerning the Variety of a Great House, and the Vessels Thereof, and the Unprofitable Vessels to Be Avoided",
-  "date": "2026-12-13"
+  "section": "",
+  "date": "2026-12-14"
 }

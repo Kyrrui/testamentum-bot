@@ -1,30 +1,26 @@
 {
-  "book": "1 Corinthians",
-  "chapter": "13",
-  "verse_start": "8",
-  "verse_end": "12",
+  "book": "Psalmicon",
+  "chapter": "7",
+  "verse_start": "1",
+  "verse_end": "4",
   "verses": [
     {
-      "verse": "8",
-      "text": "Charity never faileth: but whether there be prophecies, they shall fail; whether there be tongues, they shall cease; whether there be knowledge, it shall vanish away."
+      "verse": "1",
+      "text": "As the impulse of love toward infancy, so is the impulse of joy toward the Beloved, which bringeth forth its fruits without restraint."
     },
     {
-      "verse": "9",
-      "text": "For we know in part, and we prophesy in part."
+      "verse": "2",
+      "text": "My joy is the Lord and my impulse is toward Him: this path of mine is excellent:"
     },
     {
-      "verse": "10",
-      "text": "But when that which is perfect is come, then that which is in part shall be done away."
+      "verse": "3",
+      "text": "For this path is a help unto me because of the Lord."
     },
     {
-      "verse": "11",
-      "text": "When I was a child, I spake as a child, I understood as a child, I thought as a child: but when I became a man, I put away childish things."
-    },
-    {
-      "verse": "12",
-      "text": "For now we see through a glass, darkly; but then face to face: now I know in part; but then shall I know even as also I am known."
+      "verse": "4",
+      "text": "He hath caused me to know Himself in His simplicity without envy; His kindness hath humbled His greatness."
     }
   ],
-  "section": "Concerning the Offices of Charity and the Ages of Man",
+  "section": "",
   "date": "2026-12-16"
 }

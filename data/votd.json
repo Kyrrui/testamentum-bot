@@ -1,26 +1,30 @@
 {
-  "book": "Laodiceans",
-  "chapter": "2",
-  "verse_start": "14",
-  "verse_end": "17",
+  "book": "Evangelicon",
+  "chapter": "9",
+  "verse_start": "1",
+  "verse_end": "5",
   "verses": [
     {
-      "verse": "14",
-      "text": "For he is our peace, who hath made both one, and hath broken down the middle wall of partition between us;"
+      "verse": "1",
+      "text": "And after these things the Lord appointed other seventy and two also, and sent them two and two before his face into every city and place, whither he himself was about to come."
     },
     {
-      "verse": "15",
-      "text": "Having abolished in the flesh the enmity, even the law of commandments contained in ordinances; for to make in himself of twain one new man, so making peace;"
+      "verse": "2",
+      "text": "Therefore said he unto them, The harvest truly is great, but the labourers are few: pray ye therefore the Lord of the harvest, that he may send forth labourers into his harvest."
     },
     {
-      "verse": "16",
-      "text": "And that he might reconcile both unto God in one body by the cross, having slain the enmity thereby:"
+      "verse": "3",
+      "text": "Go your ways: behold, I send you forth as lambs among wolves: be ye therefore wise as serpents, and harmless as doves."
     },
     {
-      "verse": "17",
-      "text": "And came and preached peace to you which were afar off, and to them that were nigh."
+      "verse": "4",
+      "text": "Provide neither gold, nor silver, nor brass in your purses, nor scrip for your journey, neither two coats, neither shoes, nor yet staves: for the workman is worthy of his meat."
+    },
+    {
+      "verse": "5",
+      "text": "And into whatsoever house ye enter, first say, Peace be to this house."
     }
   ],
-  "section": "Concerning the Gentiles and Jews, Whom Christ Hath Made One, Though They Were Alien One from Another",
-  "date": "2026-12-17"
+  "section": "Seventy and Two New Disciples Appointed",
+  "date": "2026-12-18"
 }

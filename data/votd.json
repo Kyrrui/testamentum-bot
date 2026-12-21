@@ -1,26 +1,30 @@
 {
   "book": "Evangelicon",
-  "chapter": "5",
-  "verse_start": "11",
-  "verse_end": "14",
+  "chapter": "4",
+  "verse_start": "5",
+  "verse_end": "9",
   "verses": [
     {
-      "verse": "11",
-      "text": "And it came to pass the day after, that he went into a city called Nain; and many of his disciples went with him, and much people."
+      "verse": "5",
+      "text": "And it came to pass also on another sabbath, that he entered into the synagogue and taught: and there was a man whose right hand was withered."
     },
     {
-      "verse": "12",
-      "text": "Now when he came nigh to the gate of the city, behold, there was a dead man carried out, the only son of his mother, and she was a widow: and much people of the city was with her."
+      "verse": "6",
+      "text": "And the scribes and Pharisees watched him, whether he would heal on the sabbath day; that they might find an accusation against him."
     },
     {
-      "verse": "13",
-      "text": "And when the Lord saw her, he had compassion on her, and said unto her, Weep not."
+      "verse": "7",
+      "text": "But he knew their reasonings, and said to the man which had the withered hand, Rise up, and stand forth in the midst. And he arose and stood forth."
     },
     {
-      "verse": "14",
-      "text": "And he came and touched the bier: and they that bare him stood still. And he said, Young man, I say unto thee, Arise."
+      "verse": "8",
+      "text": "Then said Jesus unto them, I will ask you one thing; Is it lawful on the sabbath days to do good, or to do evil? to save life, or to destroy it? And they held their peace."
+    },
+    {
+      "verse": "9",
+      "text": "And looking round about upon them all with wrath, he said unto the man, Stretch forth thy hand. And he did so: and his hand was restored whole as the other."
     }
   ],
-  "section": "Concerning the Son of the Widow",
-  "date": "2026-12-20"
+  "section": "Concerning the Man Which Had the Withered Hand",
+  "date": "2026-12-21"
 }

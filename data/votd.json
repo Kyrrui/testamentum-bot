@@ -1,30 +1,30 @@
 {
   "book": "Evangelicon",
-  "chapter": "12",
-  "verse_start": "39",
-  "verse_end": "43",
+  "chapter": "16",
+  "verse_start": "27",
+  "verse_end": "31",
   "verses": [
     {
-      "verse": "39",
-      "text": "And he went through the cities and villages, teaching, and making a journey unto Jerusalem."
+      "verse": "27",
+      "text": "And he spake this parable unto certain which trusted in themselves that they were righteous, and accounted nothing of the rest;"
     },
     {
-      "verse": "40",
-      "text": "Then one said unto him, Lord, are they few that are being saved? And he said unto them,"
+      "verse": "28",
+      "text": "Two men went up into the temple to pray; the one a Pharisee, and the other a publican."
     },
     {
-      "verse": "41",
-      "text": "Strive to enter in through the narrow gate: for many, I say unto you, will seek to enter in, and shall not be able."
+      "verse": "29",
+      "text": "The Pharisee stood and prayed thus: God, I thank thee, that I am not as other men are, extortioners, unrighteous, adulterers, or even as this publican."
     },
     {
-      "verse": "42",
-      "text": "When once the master of the house is risen up, and hath shut to the door, and ye begin to stand outside, and to knock at the door, saying, Lord, Lord, open unto us; and he shall answer and say unto you, I know you not whence ye are:"
+      "verse": "30",
+      "text": "I fast twice in the week, I give tithes of all that I get."
     },
     {
-      "verse": "43",
-      "text": "Then shall ye begin to say, We did eat and drink in thy presence, and thou didst teach in our streets."
+      "verse": "31",
+      "text": "And the publican, standing afar off, would not lift up even his eyes unto heaven, but smote upon his breast, saying, God be propitiated to me the sinner."
     }
   ],
-  "section": "Concerning Them Which Asked Whether Few Be Saved",
-  "date": "2026-12-23"
+  "section": "Concerning the Pharisee and the Publican",
+  "date": "2026-12-24"
 }

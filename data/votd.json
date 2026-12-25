@@ -1,30 +1,26 @@
 {
-  "book": "Evangelicon",
-  "chapter": "16",
-  "verse_start": "27",
-  "verse_end": "31",
+  "book": "Romans",
+  "chapter": "8",
+  "verse_start": "24",
+  "verse_end": "27",
   "verses": [
     {
+      "verse": "24",
+      "text": "For we are saved by hope: but hope that is seen is not hope: for what a man seeth, why doth he yet hope for?"
+    },
+    {
+      "verse": "25",
+      "text": "But if we hope for that we see not, then do we with patience wait for it."
+    },
+    {
+      "verse": "26",
+      "text": "Likewise the Spirit also helpeth our infirmities: for we know not what we should pray for as we ought: but the Spirit itself maketh intercession for us with groanings which cannot be uttered."
+    },
+    {
       "verse": "27",
-      "text": "And he spake this parable unto certain which trusted in themselves that they were righteous, and accounted nothing of the rest;"
-    },
-    {
-      "verse": "28",
-      "text": "Two men went up into the temple to pray; the one a Pharisee, and the other a publican."
-    },
-    {
-      "verse": "29",
-      "text": "The Pharisee stood and prayed thus: God, I thank thee, that I am not as other men are, extortioners, unrighteous, adulterers, or even as this publican."
-    },
-    {
-      "verse": "30",
-      "text": "I fast twice in the week, I give tithes of all that I get."
-    },
-    {
-      "verse": "31",
-      "text": "And the publican, standing afar off, would not lift up even his eyes unto heaven, but smote upon his breast, saying, God be propitiated to me the sinner."
+      "text": "And he that searcheth the hearts knoweth what is the mind of the Spirit, because he maketh intercession for the saints according to the will of God."
     }
   ],
-  "section": "Concerning the Pharisee and the Publican",
-  "date": "2026-12-24"
+  "section": "Concerning the Hope Which, If It Be Seen, Shall Not Be Hope",
+  "date": "2026-12-25"
 }

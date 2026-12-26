@@ -1,26 +1,22 @@
 {
-  "book": "Romans",
-  "chapter": "8",
-  "verse_start": "24",
-  "verse_end": "27",
+  "book": "mRomans",
+  "chapter": "2",
+  "verse_start": "2",
+  "verse_end": "4",
   "verses": [
     {
-      "verse": "24",
-      "text": "For we are saved by hope: but hope that is seen is not hope: for what a man seeth, why doth he yet hope for?"
+      "verse": "2",
+      "text": "For wearing bonds in Christ Jesus I hope to salute you, if it be the Divine will that I should be counted worthy to reach unto the end;"
     },
     {
-      "verse": "25",
-      "text": "But if we hope for that we see not, then do we with patience wait for it."
+      "verse": "3",
+      "text": "For the beginning verily is well ordered, if so be I shall attain unto the goal, that I may receive mine inheritance without hindrance."
     },
     {
-      "verse": "26",
-      "text": "Likewise the Spirit also helpeth our infirmities: for we know not what we should pray for as we ought: but the Spirit itself maketh intercession for us with groanings which cannot be uttered."
-    },
-    {
-      "verse": "27",
-      "text": "And he that searcheth the hearts knoweth what is the mind of the Spirit, because he maketh intercession for the saints according to the will of God."
+      "verse": "4",
+      "text": "For I dread your very love, lest it do me an injury;"
     }
   ],
-  "section": "Concerning the Hope Which, If It Be Seen, Shall Not Be Hope",
-  "date": "2026-12-25"
+  "section": "",
+  "date": "2026-12-26"
 }

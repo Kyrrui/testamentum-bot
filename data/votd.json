@@ -1,22 +1,30 @@
 {
-  "book": "mRomans",
-  "chapter": "2",
-  "verse_start": "2",
-  "verse_end": "4",
+  "book": "Evangelicon",
+  "chapter": "14",
+  "verse_start": "36",
+  "verse_end": "40",
   "verses": [
     {
-      "verse": "2",
-      "text": "For wearing bonds in Christ Jesus I hope to salute you, if it be the Divine will that I should be counted worthy to reach unto the end;"
+      "verse": "36",
+      "text": "Then said he unto the disciples, It is impossible but that good things will come: and blessed is he through whom they come; likewise it is impossible but that offences will come: but woe unto him, through whom they come!"
     },
     {
-      "verse": "3",
-      "text": "For the beginning verily is well ordered, if so be I shall attain unto the goal, that I may receive mine inheritance without hindrance."
+      "verse": "37",
+      "text": "It were better for him if he had not been born, or if a millstone were hanged about his neck and he were cast into the sea, than that he should offend one of these little ones,"
     },
     {
-      "verse": "4",
-      "text": "For I dread your very love, lest it do me an injury;"
+      "verse": "38",
+      "text": "Take heed to yourselves: But if thy brother trespass against thee, rebuke him; and if he repent, forgive him."
+    },
+    {
+      "verse": "39",
+      "text": "And if he trespass against thee seven times in the day, and seven times in the day turn again to thee, saying, I repent; thou shalt forgive him."
+    },
+    {
+      "verse": "40",
+      "text": "Again I say unto you, That if two of you shall agree on earth as touching any thing that they shall ask, it shall be done for them of my Father which is in heaven."
     }
   ],
-  "section": "",
-  "date": "2026-12-26"
+  "section": "Concerning the Rich Man and Lazarus",
+  "date": "2026-12-27"
 }

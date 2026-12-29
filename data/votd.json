@@ -1,30 +1,26 @@
 {
-  "book": "Evangelicon",
-  "chapter": "9",
-  "verse_start": "44",
-  "verse_end": "48",
+  "book": "2 Corinthians",
+  "chapter": "4",
+  "verse_start": "13",
+  "verse_end": "16",
   "verses": [
     {
-      "verse": "44",
-      "text": "Now it came to pass, as they went, that he entered into a certain village: and a certain woman named Martha received him into her house."
+      "verse": "13",
+      "text": "We having the same spirit of faith, also believe, and therefore speak;"
     },
     {
-      "verse": "45",
-      "text": "And she had a sister called Mary, which also sat at Jesus’ feet, and heard his word."
+      "verse": "14",
+      "text": "Knowing that he which raised up the Lord Jesus shall raise up us also by Jesus, and shall present us with you."
     },
     {
-      "verse": "46",
-      "text": "But Martha was cumbered about much serving, and came to him, and said, Lord, dost thou not care that my sister hath left me to serve alone? bid her therefore that she help me."
+      "verse": "15",
+      "text": "For all things are for your sakes, that the abundant grace might through the thanksgiving of many redound to the glory of God."
     },
     {
-      "verse": "47",
-      "text": "And Jesus answered and said unto her, Martha, Martha, thou art careful and troubled about many things:"
-    },
-    {
-      "verse": "48",
-      "text": "But one thing is needful: and Mary hath chosen that good part, which shall not be taken away from her."
+      "verse": "16",
+      "text": "For which cause we faint not; but though our outward man perish, yet the inward man is renewed day by day."
     }
   ],
-  "section": "Concerning Martha and Mary",
-  "date": "2026-12-28"
+  "section": "Concerning the Gift of God, Which Is Kept as Treasure in an Earthen Vessel",
+  "date": "2026-12-29"
 }

@@ -1,26 +1,26 @@
 {
-  "book": "Trallians",
-  "chapter": "9",
+  "book": "1 Timothy",
+  "chapter": "3",
   "verse_start": "1",
   "verse_end": "4",
   "verses": [
     {
       "verse": "1",
-      "text": "Be ye deaf therefore, when any man speaketh to you apart from Jesus Christ, who ate and drank, was truly persecuted under Pontius Pilate, was truly crucified and died in the sight of those in heaven and those on earth and those under the earth;"
+      "text": "This is a true saying, if a man desire the office of a bishop, he desireth a good work."
     },
     {
       "verse": "2",
-      "text": "Who moreover was truly raised from the dead, His Father having raised Him, who in the like fashion will so raise us also who believe on Him—His Father, I say, will raise us—in Christ Jesus, apart from whom we have not true life."
+      "text": "A bishop then must be blameless, the husband of one wife, vigilant, sober, of good behaviour, given to hospitality, apt to teach;"
     },
     {
       "verse": "3",
-      "text": "But if it were as certain persons who are godless, that is unbelievers, say, that He suffered only in semblance, being themselves mere semblance, why am I in bonds?"
+      "text": "Not given to wine, no striker, not greedy of filthy lucre; but patient, not a brawler, not covetous;"
     },
     {
       "verse": "4",
-      "text": "And why also do I desire to fight with wild beasts?"
+      "text": "One that ruleth well his own house, having his children in subjection with all gravity;"
     }
   ],
-  "section": "",
-  "date": "2026-12-30"
+  "section": "Concerning the Ordination of Bishops, and What Manner of Men They Ought to Be",
+  "date": "2026-12-31"
 }
